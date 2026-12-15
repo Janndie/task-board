@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 940" preserveAspectRatio="none">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f2f1ff"/><stop offset=".48" stop-color="#dddfff"/><stop offset=".73" stop-color="#ffdfdc"/></linearGradient>
+<linearGradient id="hills" x2=".8" y2=".6"><stop stop-color="#aba9fb"/><stop offset="1" stop-color="#7874e8"/></linearGradient>
+<linearGradient id="near" x2=".9" y2=".4"><stop stop-color="#544ccc"/><stop offset="1" stop-color="#8376ed"/></linearGradient>
+</defs>
+<path fill="url(#sky)" d="M0 0h760v940H0z"/>
+<circle cx="527" cy="555" r="95" fill="#fffae9"/>
+<g fill="none" stroke="#fff" opacity=".65"><circle cx="527" cy="555" r="125"/><circle cx="527" cy="555" r="157"/></g>
+<path fill="#c2bcfa" d="M0 480 Q120 490 260 590 T520 607 Q650 540 760 554V940H0Z"/>
+<path fill="url(#hills)" d="M0 620 Q160 540 345 652 T760 605V940H0Z"/>
+<path fill="#9992f3" d="M760 552 C600 615 535 730 320 742 L0 804V940H760Z"/>
+<path fill="url(#near)" d="M0 658 C205 618 324 855 760 733V940H0Z"/>
+<path fill="#5048c7" d="M760 720 C568 696 382 925 0 867V940H760Z"/>
+<path fill="#3935a6" d="M0 764 Q125 777 302 858 T760 914V940H0Z"/>
+<g stroke="#6662ae" stroke-width="3" stroke-linecap="round" fill="none"><path d="M275 496q12 -2 19 8q5 -13 19 -16M316 459q8 -1 13 6q6 -9 14 -10M361 479q7 -1 11 5q3 -7 12 -9"/></g></svg>
+

@@ -1,0 +1,7 @@
+{
+  "name": "dreams-task-board",
+  "private": true,
+  "scripts": {
+    "start": "node scripts/start.mjs"
+  }
+}
